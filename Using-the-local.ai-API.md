@@ -36,7 +36,7 @@ Aside from the prompt, you don't have to specify a value for every parameter lis
 
 A request to local.ai's API is sent through a JSON payload, and handled as a standard SSE (server-sent events) transaction. Below is an example request to the API using `cURL` in a terminal window:
 
-```
+```bash
 curl http://localhost:8000/completions \
   -H "Content-Type: application/json" \
   -d '{
