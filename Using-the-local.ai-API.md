@@ -51,7 +51,7 @@ curl http://localhost:8000/completions \
 ### 'Bafchat' (Kotlin)
 An excerpt of Kotlin code from a Minecraft mod which provides an in-game method of interfacing with local.ai's API. The code below represents a function for sending a request to the API, as well as processing the response.
 
-```kotllin
+```kotlin
 object Bafmod3Sender {
     fun sendToAIChatbot(message: String) {
         Bafmod3Deliver.sendChatMessage(message, Bafmod3Deliver.MessageType.USER_MESSAGE) // Call sendChatMessage() before sending the message to the API
