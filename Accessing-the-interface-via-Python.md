@@ -1,5 +1,5 @@
 The get_completion() function below sits on top of the endpoint
-description at [Using-the-local.ai-API](https://github.com/louisgv/local.ai/wiki/Using-the-local.ai-API).  It 
+description at [Using-the-local.ai-API](https://github.com/louisgv/local.ai/wiki/API).  It 
 is a thin layer and does not implement all the packet options described in the Configurable parameters section
 of the documentation.  But you can easily add those by extending the data dictionary near the top of the function.
 
