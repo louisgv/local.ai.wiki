@@ -5,7 +5,7 @@ of the documentation.  But you can easily add those by extending the data dictio
 
 To use this get_completion() function, you must have installed local.ai, downloaded an LLM and started the local.ai server.
 
-<pre>
+```python
 import requests
 import json
 
@@ -38,14 +38,17 @@ def get_completion(prompt, max_tokens=512, temperature=0.6):
         return(completion)
     else:
         return(None)
-</pre>
+```
 
 Calling the LLM it then trivial:
-<pre>
+
+```python
 val = get_completion('What are the capitals of Texas and Arizona?')
 print(val)
-</pre>
+```
+
 to which the LLM responds:
-<pre>
+
+```
 The capitals of Texas is Austin, while that of Arizona is Phoenix.
-</pre>
+```
