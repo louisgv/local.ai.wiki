@@ -1,5 +1,3 @@
-## Wiki
-
 Welcome to the (W.I.P.) local.ai wiki.
 
 Everyone is welcome to contribute and edit the Wiki!
