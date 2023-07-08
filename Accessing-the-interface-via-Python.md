@@ -39,3 +39,13 @@ def get_completion(prompt, max_tokens=512, temperature=0.6):
     else:
         return(None)
 </pre>
+
+Calling the LLM it then trivial:
+<pre>
+val = get_completion('What are the capitals of Texas and Arizona?')
+print(val)
+</pre>
+to which the LLM responds:
+<pre>
+The capitals of Texas is Austin, while that of Arizona is Phoenix.
+</pre>
