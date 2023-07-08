@@ -1,6 +1,8 @@
+# API
+
 When loading a model in local.ai, a server is initialized (by default on port ```8000```) which can act as a text completion endpoint, mirroring closely that which is provided by OpenAI's own completion API. This allows you to send and receive responses from an LLM in external applications or tools.
 
-The current available API are:
+The available APIs are:
 
 - `POST` `/completions`: Similar to the instruct completion API, supports only streaming SSE request. See <https://github.com/louisgv/local.ai/issues/75>
 
@@ -33,17 +35,3 @@ Responses from local.ai's completion API can adjusted using the below parameters
 * **stop** *Should provide the same function as the 'stop_sequences' option.*
 
 Aside from the prompt, you don't have to specify a value for every parameter listed above.
-
-## Basic request example
-
-A request to local.ai's API is sent through a JSON payload, and handled as a standard SSE (server-sent events) transaction. Below is an example request to the API using `cURL` in a terminal window:
-
-```bash
-curl http://localhost:8000/completions \
-  -H "Content-Type: application/json" \
-  -d '{
-    "prompt": "You are a helpful assistant who helps answer questions with friendly answers.\\n<human>: Hey can you help me?\\n<bot>: ",
-    "max_tokens": 32,
-    "temperature": 0.6
-  }'
-```
