@@ -6,5 +6,4 @@ Everyone is **welcome** to contribute and edit the Wiki!
   - [With cURL](https://github.com/louisgv/local.ai/wiki/API-with-cURL)
   - [With Kotlin](https://github.com/louisgv/local.ai/wiki/API-with-Kotlin)
   - [With Python](https://github.com/louisgv/local.ai/wiki/API-with-Python)
-
 - [HOWTO](https://github.com/louisgv/local.ai/wiki/HOWTO)
