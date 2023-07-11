@@ -2,7 +2,7 @@
 2. Get a reliable download link (HuggingFace with hash ref)
 
 <div style="border-radius=16px; overflow:none;">
-<img width="400px" src="https://github.com/louisgv/local.ai/assets/101004444/de8fc369-d782-4f91-ab18-76380d41d027"/>
+<img width="400px" style="border-radius:50%" src="https://github.com/louisgv/local.ai/assets/101004444/de8fc369-d782-4f91-ab18-76380d41d027"/>
 </div>
 
 3. Download the model, load it into local.ai and test it out
