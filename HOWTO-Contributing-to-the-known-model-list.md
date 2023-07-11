@@ -16,7 +16,7 @@
 
 ![image](https://github.com/louisgv/local.ai/assets/101004444/59c5d07c-2386-4621-989c-7bbb95b1b4a1)
 
-7. Copy from folder where you downloaded and paste in models folder
+7. Move the downloaded model into the `models` directory:
 
 ![image](https://github.com/louisgv/local.ai/assets/101004444/dfc09604-7073-4b5b-a669-653d0c57a2a5)
 
