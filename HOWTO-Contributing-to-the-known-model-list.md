@@ -1,7 +1,9 @@
 1. Find a compatible model file (i.e from HuggingFace)
 2. Get a reliable download link (HuggingFace with hash ref)
 
-<img style="border-radius=16px; overflow:none; width=160px" src="https://github.com/louisgv/local.ai/assets/101004444/de8fc369-d782-4f91-ab18-76380d41d027"/>
+<div style="border-radius=16px; overflow:none;">
+<img width="400px" src="https://github.com/louisgv/local.ai/assets/101004444/de8fc369-d782-4f91-ab18-76380d41d027"/>
+</div>
 
 3. Download the model, load it into local.ai and test it out
 4. Add the model into a file in `/models`. If the model is of a new family, add a new file and import it accordingly.
