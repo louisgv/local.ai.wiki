@@ -4,7 +4,7 @@ When loading a model in local.ai, a server is initialized (by default on port ``
 
 The available APIs are:
 
-- `POST` `/completions`: Similar to the instruct completion API, supports only streaming SSE request. See <https://github.com/louisgv/local.ai/issues/75>
+- `POST` `/v1/completions`: Similar to the instruct completion API, supports only streaming SSE request. See <https://github.com/louisgv/local.ai/issues/75>
 
 ### Parameters
 
