@@ -11,7 +11,7 @@ import json
 
 def get_completion(prompt, max_tokens=512, temperature=0.6):
     global response
-    url = 'http://localhost:8000/completions'
+    url = 'http://localhost:8000/v1/completions'
     headers = {
         'Content-Type': 'application/json'
     }
